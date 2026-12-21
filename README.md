@@ -67,7 +67,7 @@ We found four rules that aren't in the docs, by testing on mainnet with real mon
 
 ## Try it
 
-**[nimjar.vercel.app](https://nimjar.vercel.app)**
+(hosted demo taken down; run it locally)
 
 Open it in Nimiq Pay (Mini Apps → Custom URL) to stake your own NIM, or in any browser to see the preview.
 
